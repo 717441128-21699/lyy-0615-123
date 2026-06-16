@@ -1,0 +1,6 @@
+{
+  "test_group:test_topic:0": 3,
+  "test_group:test_topic:1": 0,
+  "persist_group:test_topic:0": 3,
+  "order_group:order_topic:0": 19
+}

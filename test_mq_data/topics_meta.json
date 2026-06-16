@@ -1,0 +1,8 @@
+{
+  "test_topic": {
+    "num_partitions": 3
+  },
+  "order_topic": {
+    "num_partitions": 1
+  }
+}
